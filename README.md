@@ -1,6 +1,16 @@
 # AI reading list
 This repository is intended for someone who wants to get up-to-speed with AI in a policy professional capacity. It is not primarily intended to turn you into a full time AI system developer, but it should allow you to talk intelligently with one.
 
+# Where things stand: December 2026
+* [UK AISI evaluation of Claude Mythos Preview's cyber capabilities](https://aisi.gov.uk/blog/our-evaluation-of-claude-mythos-previews-cyber-capabilities)
+    * Anthropic announced Claude Mythos Preview on April 7, 2026 and did not release it publicly. Access went to a closed partner network through Project Glasswing. UK AISI found Mythos Preview succeeded on 73% of expert-level cyber tasks.
+* [ONCD, NSA and CISA joint statement on cryptography](https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf)
+    * Issued December 2, 2026. US AI companies disclosed discoveries that affect some cryptography in current use. The agencies found no immediate, widespread threat to encryption and called for faster migration to post-quantum cryptography.
+* [FBI: Cyber Actors Use Super Intelligence to Automate Attacks Against US Government and Private Sector](https://www.ic3.gov/PSA/2026/PSA261205)
+    * FBI public service announcement issued December 5, 2026.
+* [Bruce Schneier: Cybersecurity and the Gap Between Skill and Ability](https://schneier.com/blog/archives/2026/07/cybersecurity-and-the-gap-between-skill-and-ability.html)
+    * AI decouples attacker skill from attacker ability.
+
 # How people are using Claude Code / Agentic coding assistants 
 * [Supercharging a curious researcher](https://www.hyperdimensional.co/p/among-the-agents)
    * Dean Ball is an AI policy researcher. He uses Claude Code to automate invoice management, create educational simulations, analyze data, monitor an art market, and replicate papers.
@@ -31,8 +41,8 @@ This repository is intended for someone who wants to get up-to-speed with AI in 
     * Introductory course taught by Coursera and Google Brain cofounder Andrew Ng. Andrew is generally considered bullish on AI technology and believes catastrophic risks are overblown with applications rather than models the proper subject of regulation. 
 * [Generative AI for Everyone](https://www.deeplearning.ai/courses/generative-ai-for-everyone/)
     * Similar to AI for Everyone course but updated after ChatGPT and image generation models became common.  
-* [AI Safety: Intro to Transformative AI](https://aisafetyfundamentals.com/intro-to-tai/)
-    * BlueDot Impact focuses on educating people about transformative AI and potential catastrophic risks. They have several other courses on AI governance, economic impacts of AI, and AI alignment. The AI Safety mindset in their materials largely dominated the Biden administration's approach to frontier AI.
+* [AGI Strategy](https://bluedot.org/courses/agi-strategy)
+    * BlueDot Impact focuses on educating people about transformative AI and potential catastrophic risks. AGI Strategy is a free 25-hour cohort course and the prerequisite for their Frontier AI Governance, Technical AI Safety and Biosecurity courses. The AI Safety mindset in their materials largely dominated the Biden administration's approach to frontier AI.
 
 # Effects on particular sectors (you may need to root around for AI specific articles)
 * Advanced semiconductors
@@ -49,7 +59,11 @@ This repository is intended for someone who wants to get up-to-speed with AI in 
 * Cybersecurity 
     * [Schneier on Security](https://www.schneier.com/)
     * [Machine Speed](https://velvethamm3r.substack.com/)
-        * Weekly threat-landscape update on AI-enabled cyberattacks, defenses, and lagging policy from "daria."
+        * Weekly newsletter on AI-enabled cyberattacks, defenses, and lagging policy from Daria Bahrami, formerly head of policy at Dreadnode.
+    * [Joshua Saxe](https://joshuasaxe181906.substack.com/)
+        * Joshua runs Abundant Security and writes on AI-enabled cyber offense and defense.
+    * [Victoria Houed](https://www.linkedin.com/in/victoriahoued/)
+        * Victoria is at Ready State Labs.
 * Global Health Security and Wildlife Conservation
     * [BlueDot (different BlueDot) detects COVID-19 before the world is aware.](https://aws.amazon.com/solutions/case-studies/bluedot/)
     * [Detecting poachers with TrailGuard AI](https://globalconservation.org/trailguard-ai)
@@ -79,7 +93,7 @@ This repository is intended for someone who wants to get up-to-speed with AI in 
         * Gilad is at the University of Maryland and NIST and covers autonomous materials discovery and self-driving labs, including low-cost versions his group builds for teaching.
 * National Security
     * [Special Competitive Studies Project](https://www.scsp.ai/)
-        * Eric Schmidt's post-NSCAI effort to convince the government to take transformative technologies seriously. They publish thought papers in addition to running free events in DC.
+        * Eric Schmidt's post-NSCAI effort to convince the government to take transformative technologies seriously. They publish thought papers in addition to running free events in DC. Their [Substack](https://scsp222.substack.com/) runs live videos several times a week on AI, China, chips and national security news.
 * Robotics
     * [General Robots](https://generalrobots.substack.com/)
         * Benjie Holson's series on building a general-purpose robot company, for robotics founders, engineers, and hardware-startup readers.
@@ -97,14 +111,14 @@ This repository is intended for someone who wants to get up-to-speed with AI in 
 * [Don't Worry About the Vase](https://thezvi.substack.com/)
     * Zvi's blog. He frequently does round ups of AI-related news from Twitter and comments on hot topics. 
 * [Transformer](https://www.transformernews.ai/)
-    * Transformer is a news publication about the power and politics of transformative AI with funding from Open Philanthropy, a prominent AI Safety nonprofit funder.
+    * Transformer is a news publication about the power and politics of transformative AI with funding from Coefficient Giving, formerly Open Philanthropy, a prominent AI Safety nonprofit funder.
 * [Dario Amodei's site](https://www.darioamodei.com)
     * The CEO of Anthropic eloquently shares his thoughts about where AI is going publicly on his website.
 * [Hyperdimensional](https://www.hyperdimensional.co/)
     * Dean Ball is the author of the Trump Administration's AI Action Plan and a notable conservative expert on AI technology. 
 
 # AI Newsletters & Substacks
-A discovery-oriented master list of 38 AI newsletters worth subscribing to, grouped by topic. Some standout publications already appear above with editorial context — Don't Worry About the Vase, Transformer, and Hyperdimensional under "General blogs"; ChinAI, ChinaTalk, One Useful Thing, Dwarkesh Podcast, Jasmi.news, Diffuse AI, Machine Speed, Shalini's Substack, General Robots, and It Can Think! under "Effects on particular sectors"; Interconnects and Ahead of AI under "If you want to be an AI developer yourself" — and are not repeated here.
+A discovery-oriented master list of 44 AI newsletters worth subscribing to, grouped by topic. Some standout publications already appear above with editorial context — Don't Worry About the Vase, Transformer, and Hyperdimensional under "General blogs"; ChinAI, ChinaTalk, One Useful Thing, Dwarkesh Podcast, Jasmi.news, Diffuse AI, Machine Speed, Shalini's Substack, General Robots, and It Can Think! under "Effects on particular sectors"; Interconnects and Ahead of AI under "If you want to be an AI developer yourself" — and are not repeated here.
 
 ## Policy & Governance
 * [AI as Normal Technology](https://www.normaltech.ai/) — Sayash Kapoor
@@ -115,14 +129,22 @@ A discovery-oriented master list of 38 AI newsletters worth subscribing to, grou
     * Friday-shipped newsletter at the intersection of AI development and regulation.
 * [Forecasting Research Institute](https://forecastingresearch.substack.com/)
     * Applies the science of forecasting to high-stakes AI decisions, for readers who like rigorous prediction methodology.
+* [Launchpad](https://horizonlaunchpad.substack.com/) — Horizon Institute for Public Service
+    * Career advice, explainers, and interviews for people moving into emerging tech policy.
+* [Macroscience](https://www.macroscience.org/) — Andrew Gerard
+    * Science policy and metascience, including how immigration rules affect US research.
 * [Miles's Substack](https://milesbrundage.substack.com/) — Miles Brundage
     * Former OpenAI policy researcher's commentary on AI governance, safety, and frontier policy.
 * [Morgan's Substack](https://morganlivingston.substack.com/) — Morgan Livingston
     * AI policy analyst (IAPS) covering AI governance and policy issues.
+* [Nihal J. Krishan](https://nihalkrishan.substack.com/)
+    * CFR fellow and former FedScoop reporter covering AI and tech policy events in Washington, D.C., including copyright and creative rights debates.
 * [The Power Law](https://blog.peterwildeford.com/) — Peter Wildeford
     * Forecaster's analysis of AI, national security, and emerging-technology trends.
 * [Rising Tide](https://helentoner.substack.com/) — Helen Toner
     * Intermittent thoughts on navigating the transition to advanced AI from a former OpenAI board member.
+* [STABL](https://stablai.substack.com/) — Sayash Kapoor, Rishi Bommasani, and Arvind Narayanan
+    * Nonprofit lab launched November 2026 that studies the human and organizational bottlenecks that set the pace of AI's impact on society.
 * [Threading the Needle](https://writing.antonleicht.me/) — Anton Leicht
     * Weekly analysis of the political economy of AI for policymakers and governance professionals.
 
@@ -153,6 +175,8 @@ A discovery-oriented master list of 38 AI newsletters worth subscribing to, grou
     * Accessible, human-centered analysis of AI advancements for enthusiasts and professionals seeking depth without jargon.
 * [Mixture of Experts](https://mitfuturetech.substack.com/) — MIT FutureTech
     * Interdisciplinary takes on AI/computing trends and their impacts on science, policy, and society.
+* [Ramez Naam](https://www.rameznaam.com/)
+    * Influential writer on AI recursive self-improvement. Climate and deep tech investor at Prime Movers Lab and author of the Nexus trilogy.
 * [Second Thoughts](https://secondthoughts.ai/) — Steve Newman
     * Accessible, jargon-free analysis of major AI issues for general readers.
 * [Steve Blank](https://steveblank.substack.com/)
@@ -185,6 +209,8 @@ A discovery-oriented master list of 38 AI newsletters worth subscribing to, grou
     * Accessible commentary on notable AI developments for intellectually curious non-specialists.
 * [Artificial Bureaucracy](https://artificialbureaucracy.substack.com/) — Kevin Baker
     * History of computing, for readers interested in tech's historical context and evolution.
+* [Breakwater Initiative](https://breakwaterinitiative.substack.com/) — Molly Kinder
+    * Nonpartisan policy initiative launched December 8, 2026 to prepare policy responses to AI's effects on employment. Fiscally sponsored by RF Catalytic Capital, a Rockefeller Foundation affiliate.
 * [Blood in the Machine](https://www.bloodinthemachine.com/) — Brian Merchant
     * Reporting on AI, tech, labor, and power for "everyone Silicon Valley is happening to."
 * [Notes on AI Readiness](https://alexkotran.substack.com/) — Alex Kotran
