@@ -176,7 +176,7 @@ A discovery-oriented master list of 44 AI newsletters worth subscribing to, grou
 * [Mixture of Experts](https://mitfuturetech.substack.com/) — MIT FutureTech
     * Interdisciplinary takes on AI/computing trends and their impacts on science, policy, and society.
 * [Ramez Naam](https://www.rameznaam.com/)
-    * Climate and deep tech investor at Prime Movers Lab and author of the Nexus trilogy. Writes on AI, energy, and climate.
+    * Climate and deep tech investor at Prime Movers Lab and author of the Nexus trilogy. Writes about AI recursive self-improvement.
 * [Second Thoughts](https://secondthoughts.ai/) — Steve Newman
     * Accessible, jargon-free analysis of major AI issues for general readers.
 * [Steve Blank](https://steveblank.substack.com/)
