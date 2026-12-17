@@ -118,7 +118,7 @@ This repository is intended for someone who wants to get up-to-speed with AI in 
     * Dean Ball is the author of the Trump Administration's AI Action Plan and a notable conservative expert on AI technology. 
 
 # AI Newsletters & Substacks
-A discovery-oriented master list of 42 AI newsletters worth subscribing to, grouped by topic. Some standout publications already appear above with editorial context — Don't Worry About the Vase, Transformer, and Hyperdimensional under "General blogs"; ChinAI, ChinaTalk, One Useful Thing, Dwarkesh Podcast, Jasmi.news, Diffuse AI, Machine Speed, Shalini's Substack, General Robots, and It Can Think! under "Effects on particular sectors"; Interconnects and Ahead of AI under "If you want to be an AI developer yourself" — and are not repeated here.
+A discovery-oriented master list of 44 AI newsletters worth subscribing to, grouped by topic. Some standout publications already appear above with editorial context — Don't Worry About the Vase, Transformer, and Hyperdimensional under "General blogs"; ChinAI, ChinaTalk, One Useful Thing, Dwarkesh Podcast, Jasmi.news, Diffuse AI, Machine Speed, Shalini's Substack, General Robots, and It Can Think! under "Effects on particular sectors"; Interconnects and Ahead of AI under "If you want to be an AI developer yourself" — and are not repeated here.
 
 ## Policy & Governance
 * [AI as Normal Technology](https://www.normaltech.ai/) — Sayash Kapoor
@@ -175,6 +175,8 @@ A discovery-oriented master list of 42 AI newsletters worth subscribing to, grou
     * Accessible, human-centered analysis of AI advancements for enthusiasts and professionals seeking depth without jargon.
 * [Mixture of Experts](https://mitfuturetech.substack.com/) — MIT FutureTech
     * Interdisciplinary takes on AI/computing trends and their impacts on science, policy, and society.
+* [Ramez Naam](https://www.rameznaam.com/)
+    * Climate and deep tech investor at Prime Movers Lab and author of the Nexus trilogy. Writes on AI, energy, and climate.
 * [Second Thoughts](https://secondthoughts.ai/) — Steve Newman
     * Accessible, jargon-free analysis of major AI issues for general readers.
 * [Steve Blank](https://steveblank.substack.com/)
@@ -207,6 +209,8 @@ A discovery-oriented master list of 42 AI newsletters worth subscribing to, grou
     * Accessible commentary on notable AI developments for intellectually curious non-specialists.
 * [Artificial Bureaucracy](https://artificialbureaucracy.substack.com/) — Kevin Baker
     * History of computing, for readers interested in tech's historical context and evolution.
+* [Breakwater Initiative](https://breakwaterinitiative.substack.com/) — Molly Kinder
+    * Nonpartisan policy initiative launched December 8, 2026 to prepare policy responses to AI's effects on employment. Fiscally sponsored by RF Catalytic Capital, a Rockefeller Foundation affiliate.
 * [Blood in the Machine](https://www.bloodinthemachine.com/) — Brian Merchant
     * Reporting on AI, tech, labor, and power for "everyone Silicon Valley is happening to."
 * [Notes on AI Readiness](https://alexkotran.substack.com/) — Alex Kotran
